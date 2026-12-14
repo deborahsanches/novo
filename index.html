@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu controle financeiro</title>
+     <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Meu controle Financeiro</h1>
+            <p>Organize seus ganhos,contas e pagamento</p>
+        </header>
+        <div class="resumo">
+            <div class="card">
+                <p>Total de ganhos</p>
+                <h2 class="verde" id="TotalGanhos">R$ 0,00</h2>
+            </div>
+             <div class="card">
+                <p>Total de contas</p>
+                <h2 class="vermelho" id="TotalContas">R$ 0,00</h2>
+             </div>
+            <div class="card">
+                <p>Contas pagas</p>
+                <h2 class="azul" id="Totalpago">R$ 0,00</h2>
+                <div class="Saldo">
+                    <p>Saldo previsto após todos os pagamentos</p>
+                    <h2 id="Saldo">R$ 0,00</h2>
+                    <p id="mensagem">Adicione seus ganhos e despesas</p>
+                </div>
+                 <section class="secao">
+                    <h3>Adicionar ganho</h3>
+                    <form id="formGanho">
+                          <input id="nomeGanho" placeholder="Ex: Salário" required>
+                          <input id="valorGanho" type="number" placeholder="Valor (R$)" min="0.01" step="0.01" required>
+                          <input id="dataGanho" type="date" required>
+                          <button type="submit">Adicionar ganho</button>
+                    </form>
+                     <div class="lista" id="listaGanhos"></div>
+                 </section>
+                  <section class="secao">
+                    <h3>Adicionar conta</h3>
+
+                    <form id="formConta">
+                          <input id="nomeConta" placeholder="Ex: Netflix" required>
+                          <input id="valorConta" type="number" placeholder="Valor (R$)" min="0.01" step="0.01" required>
+                          <input id="dataConta" type="date" required>
+                          <button type="submit">Adicionar conta</button>
+                    </form>
+                    <div class="lista"id="listaContas"></div>
+                  </section>
+
+                  <section class="secao">
+                    <h3>Organização financeira</h3>
+                    <p id="situacao">Cadastre seus dados para viralizar sua situação.</p>
+
+                    <br>
+
+                    <h3>próximos vencimento</h3>
+                    <div id="vencimentos"></div>
+                  </section>
+
+            </div>
+           <script src="script.js"></script>
+        </div>
+    </div>
+</body>
+</html>
